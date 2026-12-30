@@ -1,8 +1,8 @@
-# Zásady ochrany súkromia: MHD Bardejov
+# Zásady ochrany súkromia: MHD Bardejov Offline
 
 Platné od 30. decembra 2026
 
-Tieto zásady platia pre apku MHD Bardejov pre telefóny s Androidom a hodinky s Wear OS. Apku vydáva SK players.
+Tieto zásady platia pre apku MHD Bardejov Offline pre telefóny s Androidom a hodinky s Wear OS. Apku vydáva SK players.
 
 **V skratke:** apka nemá účty, reklamy ani sledovanie. Vývojár z nej nedostáva žiadne údaje o tebe. To, čo si v apke uložíš, zostáva v tvojich zariadeniach a prípadne v tvojej zálohe Google.
 
@@ -56,4 +56,4 @@ Apka je pre všetkých a údaje nezbiera od nikoho, teda ani od detí.
 
 ## Zmeny a kontakt
 
-Ak sa zásady zmenia, nové znenie bude na tejto stránke s novým dátumom. S otázkami napíš na e-mail vývojára, ktorý je uvedený na stránke apky MHD Bardejov v Google Play.
+Ak sa zásady zmenia, nové znenie bude na tejto stránke s novým dátumom. S otázkami napíš na e-mail vývojára, ktorý je uvedený na stránke apky MHD Bardejov Offline v Google Play.
